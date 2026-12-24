@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TTOS Studio — Product Brochure</title>
+  <style>
+    :root { --primary: #3b0764; --accent: #7c3aed; --indigo: #4f46e5; --ink: #0f172a; --muted: #475569; --border: #e2e8f0; --surface: #f8fafc; --white: #ffffff; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif; color: var(--ink); background: #e2e8f0; line-height: 1.5; padding: 24px 12px; }
+    .page { max-width: 900px; margin: 0 auto; background: var(--white); border-radius: 14px; overflow: hidden; box-shadow: 0 20px 50px rgba(15, 23, 42, 0.14); }
+    .hero { background: linear-gradient(135deg, #1e1b4b 0%, #4c1d95 55%, #6d28d9 100%); color: var(--white); padding: 36px 40px 32px; }
+    .badge { display: inline-block; background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28); border-radius: 999px; padding: 4px 12px; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; margin-bottom: 14px; }
+    .hero h1 { font-size: 32px; line-height: 1.15; margin-bottom: 10px; }
+    .hero p { font-size: 16px; color: rgba(255,255,255,0.92); max-width: 740px; }
+    .content { padding: 30px 40px 34px; display: grid; gap: 24px; }
+    h2 { font-size: 18px; color: var(--primary); margin-bottom: 12px; padding-bottom: 6px; border-bottom: 2px solid var(--border); }
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px; }
+    .card h3 { font-size: 15px; color: var(--indigo); margin-bottom: 8px; }
+    .card li { font-size: 13.5px; color: var(--muted); }
+    ul { padding-left: 18px; display: grid; gap: 6px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .pill-card { border: 1px solid var(--border); border-top: 3px solid var(--accent); border-radius: 10px; padding: 14px; background: var(--white); }
+    .pill-card strong { display: block; font-size: 13.5px; margin-bottom: 4px; }
+    .pill-card span { font-size: 12.5px; color: var(--muted); }
+    .preview-strip { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .preview-box { border: 1px solid var(--border); border-radius: 10px; overflow: hidden; background: var(--surface); text-align: center; }
+    .preview-box img { width: 100%; height: 190px; object-fit: cover; display: block; }
+    .preview-box figcaption { padding: 8px 10px; font-size: 12px; color: var(--muted); border-top: 1px solid var(--border); }
+    .contact { background: #0f172a; color: var(--white); padding: 24px 40px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; }
+    .contact h3 { font-size: 18px; margin-bottom: 4px; }
+    .contact p { font-size: 13px; color: #cbd5e1; }
+    .contact-list { display: grid; gap: 4px; font-size: 13.5px; }
+    .contact-list a { color: #c4b5fd; text-decoration: none; }
+    @media (max-width: 720px) { .two-col, .grid-3, .preview-strip { grid-template-columns: 1fr; } .hero, .content, .contact { padding: 24px; } }
+    @media print { body { background: var(--white); padding: 0; } .page { box-shadow: none; border-radius: 0; max-width: 100%; } .hero, .contact, .card, .pill-card { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
+  </style>
+</head>
+<body>
+  <article class="page">
+    <header class="hero">
+      <div class="badge">Multimedia Automation · Neural TTS + 1080p Video</div>
+      <h1>TTOS Studio</h1>
+      <p>
+        Transform PowerPoint (`.pptx`) or PDF decks and structured scripts into synchronized,
+        multi-speaker Full HD 1080p narrated videos — effortlessly through a visual web studio or CLI.
+      </p>
+    </header>
+    <main class="content">
+      <section class="two-col">
+        <div class="card">
+          <h3>From Script to Video in Minutes</h3>
+          <ul>
+            <li><strong>Drag &amp; drop inputs:</strong> upload any `.txt` script and `.pptx` / `.pdf` deck.</li>
+            <li><strong>Auto speaker detection:</strong> customize voice, speed &amp; pitch per speaker.</li>
+            <li><strong>Zero manual editing:</strong> slides align automatically to each spoken segment.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Ideal For</h3>
+          <ul>
+            <li><strong>Education &amp; e-learning:</strong> narrated lessons and accessible courseware.</li>
+            <li><strong>Corporate onboarding:</strong> fast updates without studio re-recordings.</li>
+            <li><strong>Product demos &amp; agencies:</strong> multi-voice pitches and explainers.</li>
+          </ul>
+        </div>
+      </section>
+      <section>
+        <h2>Core Capabilities</h2>
+        <div class="grid-3">
+          <div class="pill-card"><strong>20+ Neural Voices</strong><span>Assign natural voices per speaker, tune rate &amp; pitch, and test live previews before rendering.</span></div>
+          <div class="pill-card"><strong>Exact Slide Sync</strong><span>High-resolution slide rendering paired with configurable pauses between speakers and slides.</span></div>
+          <div class="pill-card"><strong>Web Studio + CLI</strong><span>Live progress, built-in 1080p player, MP4/MP3 export, and batch command-line automation.</span></div>
+        </div>
+      </section>
+      <section>
+        <h2>Studio Preview</h2>
+        <div class="preview-strip">
+          <figure class="preview-box"><img src="../assets/screenshots/02-configuracion-voces.png" alt="Voice Configuration"><figcaption>Auto-detected speakers, neural voices &amp; live audio preview</figcaption></figure>
+          <figure class="preview-box"><img src="../assets/screenshots/04-video-reproductor.png" alt="Full HD Output Player"><figcaption>Built-in 1080p video player &amp; instant MP4 download</figcaption></figure>
+        </div>
+      </section>
+    </main>
+    <footer class="contact">
+      <div>
+        <h3>Schedule a live demonstration</h3>
+        <p>Automated content pipelines · Institutional &amp; corporate video production tools</p>
+      </div>
+      <div class="contact-list">
+        <div><strong>Contact:</strong> Orlando</div>
+        <div><strong>WhatsApp:</strong> <a href="https://wa.me/543814720355">+54 381 472-0355</a></div>
+        <div><strong>Email:</strong> <a href="mailto:info@mastercode.net.ar">info@mastercode.net.ar</a></div>
+        <div><strong>GitHub:</strong> <a href="https://github.com/osposto">github.com/osposto</a></div>
+      </div>
+    </footer>
+  </article>
+</body>
+</html>
